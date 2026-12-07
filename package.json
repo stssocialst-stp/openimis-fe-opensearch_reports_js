@@ -1,6 +1,6 @@
 {
   "name": "@stssocialst-stp/fe-opensearch_reports",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "license": "AGPL-3.0-only",
   "description": "openIMIS Frontend OpenSearch reports module",
   "repository": {
